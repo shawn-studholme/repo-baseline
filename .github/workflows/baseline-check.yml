@@ -4,6 +4,7 @@ on:
     branches:
       - main
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -20,3 +21,12 @@ jobs:
 
         - name: SECURITY.md must exist
           run: test -f SECURITY.md
+
+        - name: CODEOWNERS must exist
+          run: test -f .github/CODEOWNERS
+
+        - name: PR template must exist
+          run: test -f .github/pull_request_template.md
+
+        - name: Dependabot config must exist
+          run: test -f .github/dependabot.yml
