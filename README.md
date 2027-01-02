@@ -13,3 +13,5 @@ My starting point for new projects: controls before code.
 - [ ] Push protection, Dependabot alerts and security updates
 - [ ] Private vulnerability reporting
 - [ ] Choose a licence (no licence means all rights reserved)
+- [ ] Actions permissions: allow owner + GitHub-made actions only; require full-length SHA pinning
+- [ ] CodeQL default setup
